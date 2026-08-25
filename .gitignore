@@ -1,0 +1,37 @@
+# Secrets and local env
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Logs, caches, generated images
+logger/
+logs/
+output_log/
+*.log
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+failed_samples.csv
+textgrad_cache/
+*.db
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Model weights
+*.safetensors
+*.bin
+*.ckpt
+*.pt
+*.pth

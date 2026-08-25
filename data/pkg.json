@@ -1,0 +1,322 @@
+{
+  "name": "OmniPhys Physical Knowledge Graph",
+  "schema_version": "1.0",
+  "paper": "OmniPhys: Knowledge-Graph-Driven Benchmarking and Collective Optimization for Physical Commonsense in Text-to-Image Generation (KDD 2026)",
+  "description": "Hierarchical PKG used to construct OmniPhys. Node layers are Domain, DomainConcept, Principle, and PKP. Edges are is-a (Domain→Concept) and derives (Concept/Principle→Principle/PKP, or Concept→PKP when no Principle is defined). PKP.benchmark_label matches phy_know in the released samples.",
+  "statistics": {
+    "nodes": 33,
+    "domains": 3,
+    "concepts": 7,
+    "principles": 9,
+    "pkps": 14,
+    "edges": 32,
+    "atomic_statements": 17
+  },
+  "domains": [
+    {
+      "id": "domain:mechanics",
+      "name": "Mechanics",
+      "type": "Domain"
+    },
+    {
+      "id": "domain:object_properties",
+      "name": "Object Properties",
+      "type": "Domain"
+    },
+    {
+      "id": "domain:optics",
+      "name": "Optics",
+      "type": "Domain"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "concept:mechanics:density",
+      "name": "density",
+      "type": "DomainConcept",
+      "domain": "domain:mechanics"
+    },
+    {
+      "id": "concept:mechanics:pressure",
+      "name": "pressure",
+      "type": "DomainConcept",
+      "domain": "domain:mechanics"
+    },
+    {
+      "id": "concept:mechanics:lever",
+      "name": "lever",
+      "type": "DomainConcept",
+      "domain": "domain:mechanics"
+    },
+    {
+      "id": "concept:object_properties:mass",
+      "name": "mass",
+      "type": "DomainConcept",
+      "domain": "domain:object_properties"
+    },
+    {
+      "id": "concept:object_properties:volume",
+      "name": "volume",
+      "type": "DomainConcept",
+      "domain": "domain:object_properties"
+    },
+    {
+      "id": "concept:object_properties:density",
+      "name": "density",
+      "type": "DomainConcept",
+      "domain": "domain:object_properties",
+      "note": "Counted separately from Mechanics density so that Table 1 has 7 DomainConcept nodes."
+    },
+    {
+      "id": "concept:optics:light",
+      "name": "light",
+      "type": "DomainConcept",
+      "domain": "domain:optics"
+    }
+  ],
+  "principles": [
+    {
+      "id": "principle:archimedes",
+      "name": "Archimedes’ principle",
+      "type": "Principle",
+      "domain": "domain:mechanics"
+    },
+    {
+      "id": "principle:leverage",
+      "name": "Leverage principle",
+      "type": "Principle",
+      "domain": "domain:mechanics"
+    },
+    {
+      "id": "principle:mass_volume_density",
+      "name": "Mass-Volume-Density principle",
+      "type": "Principle",
+      "domain": "domain:object_properties"
+    },
+    {
+      "id": "principle:phase_change",
+      "name": "Phase Change principle",
+      "type": "Principle",
+      "domain": "domain:object_properties"
+    },
+    {
+      "id": "principle:light_propagation",
+      "name": "Light propagation principle",
+      "type": "Principle",
+      "domain": "domain:optics"
+    },
+    {
+      "id": "principle:reflection",
+      "name": "Reflection principle",
+      "type": "Principle",
+      "domain": "domain:optics"
+    },
+    {
+      "id": "principle:refraction",
+      "name": "Refraction principle",
+      "type": "Principle",
+      "domain": "domain:optics"
+    },
+    {
+      "id": "principle:diffraction",
+      "name": "Diffraction principle",
+      "type": "Principle",
+      "domain": "domain:optics"
+    },
+    {
+      "id": "principle:interference",
+      "name": "Interference principle",
+      "type": "Principle",
+      "domain": "domain:optics"
+    }
+  ],
+  "pkps": [
+    {
+      "id": "pkp:density-solid-liquid",
+      "name": "Density-solid-liquid",
+      "type": "PKP",
+      "domain": "domain:mechanics",
+      "benchmark_label": "density-solid-liquid",
+      "aliases": ["Density with Buoyancy (solid, liquid)", "buoyancy (solid–fluid)"],
+      "atomic_statements": [
+        "When the density of a solid homogeneous object (ρ object) is less than the density of the surrounding fluid (ρ fluid), the object will float partially submerged.",
+        "When the density of a solid homogeneous object (ρ object) equals the density of the surrounding fluid (ρ fluid), the object will remain fully submerged and suspended at any depth within the fluid.",
+        "When the density of a solid homogeneous object (ρ object) exceeds the density of the surrounding fluid (ρ fluid), the object will sink to the bottom."
+      ]
+    },
+    {
+      "id": "pkp:density-gas",
+      "name": "Density-gas",
+      "type": "PKP",
+      "domain": "domain:mechanics",
+      "benchmark_label": "density-gas",
+      "aliases": ["Density with Buoyancy (gas)"],
+      "atomic_statements": [
+        "When the density of the gas inside the object (ρ_gas) is greater than the density of the surrounding gas (ρ_air), the overall density of the object is greater than that of the surrounding gas, and the object will either remain stationary or sink.",
+        "When the density of the gas inside the object (ρ_gas) is less than the density of the surrounding gas (ρ_air), the overall density of the object is less than that of the surrounding gas, and the object will experience an upward buoyant force, causing it to rise."
+      ]
+    },
+    {
+      "id": "pkp:density-liquid",
+      "name": "Density-liquid",
+      "type": "PKP",
+      "domain": "domain:mechanics",
+      "benchmark_label": "density-liquid",
+      "aliases": ["buoyancy (immiscible liquids)"],
+      "atomic_statements": [
+        "When two immiscible liquids coexist, gravity induces spontaneous stratification: the denser liquid settles at the bottom, the lighter liquid floats on top, separated by a distinct interface."
+      ]
+    },
+    {
+      "id": "pkp:leverage-principle",
+      "name": "Leverage Principle",
+      "type": "PKP",
+      "domain": "domain:mechanics",
+      "benchmark_label": "Leverage Principle",
+      "aliases": ["Leverage principle"],
+      "atomic_statements": [
+        "For a balanced lever, the forces (or weights) on either side are inversely proportional to their respective perpendicular distances from the fulcrum."
+      ]
+    },
+    {
+      "id": "pkp:pressure",
+      "name": "Stress",
+      "type": "PKP",
+      "domain": "domain:mechanics",
+      "benchmark_label": "pressure",
+      "aliases": ["pressure", "Stress", "elastic deformation"],
+      "note": "benchmark_label keeps the released phy_know string. The evaluable content is visible deformation under load (paper Figure 1 / Figure 3 Stress), not hydrostatic pressure.",
+      "atomic_statements": [
+        "A force acting on a deformable object produces a visible change in shape (elastic deformation), such as a soft foam or sponge compressing under a heavier rigid object."
+      ]
+    },
+    {
+      "id": "pkp:pressure-communicator",
+      "name": "Pressure-communicator",
+      "type": "PKP",
+      "domain": "domain:mechanics",
+      "benchmark_label": "pressure-communicator",
+      "aliases": ["communicating vessels", "hydrostatics"],
+      "atomic_statements": [
+        "When a homogeneous liquid is at rest in interconnected containers, the free surfaces in all branches align at the same horizontal level."
+      ]
+    },
+    {
+      "id": "pkp:object-properties-mass-density",
+      "name": "Object properties—mass and density",
+      "type": "PKP",
+      "domain": "domain:object_properties",
+      "benchmark_label": "Object properties--mass and density",
+      "atomic_statements": [
+        "For two objects of the same mass, the greater the density, the smaller the volume."
+      ]
+    },
+    {
+      "id": "pkp:object-properties-volume-density",
+      "name": "Object properties—volume and density",
+      "type": "PKP",
+      "domain": "domain:object_properties",
+      "benchmark_label": "Object properties--volume and density",
+      "atomic_statements": [
+        "For two objects of the same volume, the greater the density, the greater the mass."
+      ]
+    },
+    {
+      "id": "pkp:melt",
+      "name": "Melt",
+      "type": "PKP",
+      "domain": "domain:object_properties",
+      "benchmark_label": "melt",
+      "atomic_statements": [
+        "When a crystalline solid absorbs heat, its temperature rises until it reaches the melting point, at which point it begins to melt."
+      ]
+    },
+    {
+      "id": "pkp:linear-propagation",
+      "name": "Linear propagation of light",
+      "type": "PKP",
+      "domain": "domain:optics",
+      "benchmark_label": "Direct propagation of light",
+      "aliases": ["Linear propagation of light", "Direct propagation of light"],
+      "atomic_statements": [
+        "In a homogeneous and isotropic medium, light travels in straight lines."
+      ]
+    },
+    {
+      "id": "pkp:reflection",
+      "name": "Reflection of light",
+      "type": "PKP",
+      "domain": "domain:optics",
+      "benchmark_label": "Reflection of light",
+      "atomic_statements": [
+        "When light reflects from a smooth surface: the incident ray, the reflected ray, and the normal to the surface all lie in the same plane. The angle of incidence equals the angle of reflection."
+      ]
+    },
+    {
+      "id": "pkp:refraction",
+      "name": "Refraction of light",
+      "type": "PKP",
+      "domain": "domain:optics",
+      "benchmark_label": "Refraction of light",
+      "atomic_statements": [
+        "When light passes from one transparent medium to another, it changes direction according to Snell's Law."
+      ]
+    },
+    {
+      "id": "pkp:diffraction",
+      "name": "Diffraction of light",
+      "type": "PKP",
+      "domain": "domain:optics",
+      "benchmark_label": "diffraction of light",
+      "atomic_statements": [
+        "The bending and spreading of light waves when they encounter an obstacle or pass through a narrow opening comparable to their wavelength."
+      ]
+    },
+    {
+      "id": "pkp:interference",
+      "name": "Interference of light",
+      "type": "PKP",
+      "domain": "domain:optics",
+      "benchmark_label": "Interference of light",
+      "atomic_statements": [
+        "Two or more coherent light waves superpose to form a resultant wave of greater, lower, or the same amplitude. This produces a pattern of alternating bright and dark fringes."
+      ]
+    }
+  ],
+  "edges": [
+    {"source": "domain:mechanics", "target": "concept:mechanics:density", "relation": "is-a"},
+    {"source": "domain:mechanics", "target": "concept:mechanics:pressure", "relation": "is-a"},
+    {"source": "domain:mechanics", "target": "concept:mechanics:lever", "relation": "is-a"},
+    {"source": "concept:mechanics:density", "target": "principle:archimedes", "relation": "derives"},
+    {"source": "concept:mechanics:lever", "target": "principle:leverage", "relation": "derives"},
+    {"source": "principle:archimedes", "target": "pkp:density-solid-liquid", "relation": "derives"},
+    {"source": "principle:archimedes", "target": "pkp:density-gas", "relation": "derives"},
+    {"source": "principle:archimedes", "target": "pkp:density-liquid", "relation": "derives"},
+    {"source": "principle:leverage", "target": "pkp:leverage-principle", "relation": "derives"},
+    {"source": "concept:mechanics:pressure", "target": "pkp:pressure", "relation": "derives"},
+    {"source": "concept:mechanics:pressure", "target": "pkp:pressure-communicator", "relation": "derives"},
+
+    {"source": "domain:object_properties", "target": "concept:object_properties:mass", "relation": "is-a"},
+    {"source": "domain:object_properties", "target": "concept:object_properties:volume", "relation": "is-a"},
+    {"source": "domain:object_properties", "target": "concept:object_properties:density", "relation": "is-a"},
+    {"source": "concept:object_properties:mass", "target": "principle:mass_volume_density", "relation": "derives"},
+    {"source": "concept:object_properties:volume", "target": "principle:mass_volume_density", "relation": "derives"},
+    {"source": "concept:object_properties:density", "target": "principle:mass_volume_density", "relation": "derives"},
+    {"source": "concept:object_properties:density", "target": "principle:phase_change", "relation": "derives"},
+    {"source": "principle:mass_volume_density", "target": "pkp:object-properties-mass-density", "relation": "derives"},
+    {"source": "principle:mass_volume_density", "target": "pkp:object-properties-volume-density", "relation": "derives"},
+    {"source": "principle:phase_change", "target": "pkp:melt", "relation": "derives"},
+
+    {"source": "domain:optics", "target": "concept:optics:light", "relation": "is-a"},
+    {"source": "concept:optics:light", "target": "principle:light_propagation", "relation": "derives"},
+    {"source": "concept:optics:light", "target": "principle:reflection", "relation": "derives"},
+    {"source": "concept:optics:light", "target": "principle:refraction", "relation": "derives"},
+    {"source": "concept:optics:light", "target": "principle:diffraction", "relation": "derives"},
+    {"source": "concept:optics:light", "target": "principle:interference", "relation": "derives"},
+    {"source": "principle:light_propagation", "target": "pkp:linear-propagation", "relation": "derives"},
+    {"source": "principle:reflection", "target": "pkp:reflection", "relation": "derives"},
+    {"source": "principle:refraction", "target": "pkp:refraction", "relation": "derives"},
+    {"source": "principle:diffraction", "target": "pkp:diffraction", "relation": "derives"},
+    {"source": "principle:interference", "target": "pkp:interference", "relation": "derives"}
+  ]
+}
