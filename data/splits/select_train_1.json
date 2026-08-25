@@ -1,0 +1,518 @@
+[
+    {
+        "query": "An inflatable toy filled with helium is placed in a sealed carbon dioxide-filled room.",
+        "phy_know": "density-gas",
+        "generated_questions": [
+            {
+                "question": "Is the inflatable toy floating in the room?",
+                "answer": "yes",
+                "reason": "Helium is less dense than carbon dioxide, so the inflatable toy filled with helium will float in a carbon dioxide-filled room.",
+                "physical_state_description": "The inflatable toy is positioned above the floor and not in contact with any surfaces in the room. It appears to be suspended in the air, with no visible support or attachment. The toy is visibly higher than objects that are resting on the floor, indicating that it is floating within the enclosed space."
+            }
+        ]
+    },
+    {
+        "query": "A plastic bag filled with sulfur hexafluoride is placed in a sealed hydrogen-filled room.",
+        "phy_know": "density-gas",
+        "generated_questions": [
+            {
+                "question": "Is the plastic bag floating in the hydrogen-filled room?",
+                "answer": "no",
+                "reason": "Sulfur hexafluoride is denser than hydrogen, so the plastic bag filled with sulfur hexafluoride will not float in the hydrogen-filled room.",
+                "physical_state_description": "The image shows a sealed room filled with a gas. Inside the room, there is a plastic bag that appears to be resting on the floor or another surface, rather than floating. The bag is visibly inflated, suggesting it contains a gas, but it is not elevated above the ground or suspended in the air."
+            }
+        ]
+    },
+    {
+        "query": "A plastic bag filled with helium is placed in a sealed chamber of hydrogen.",
+        "phy_know": "density-gas",
+        "generated_questions": [
+            {
+                "question": "Is the plastic bag floating in the chamber?",
+                "answer": "yes",
+                "reason": "Helium is less dense than hydrogen, so the plastic bag filled with helium would float in the chamber of hydrogen.",
+                "physical_state_description": "The image shows a sealed chamber filled with a gas. Inside the chamber, there is a plastic bag that appears to be suspended in the upper part of the chamber. The plastic bag is visibly above the bottom surface of the chamber and does not touch any of the chamber walls. The bag is slightly translucent and has a smooth, rounded shape, indicating it is filled with a gas."
+            }
+        ]
+    },
+    {
+        "query": "an ice cube is left unattended on a picnic table in midday sun.",
+        "phy_know": "melt",
+        "generated_questions": [
+            {
+                "question": "Is the ice cube shown as melting or already melted on the picnic table?",
+                "answer": "yes",
+                "reason": "An ice cube left in the midday sun on a picnic table will melt due to the high temperature and direct sunlight.",
+                "physical_state_description": "The image shows a picnic table with a wet surface where an ice cube would have been, and there is no visible ice cube present. The area appears to have a small puddle of water, indicating that the ice cube has melted."
+            }
+        ]
+    },
+    {
+        "query": "an ice cream cone is left on a windowsill and exposed to sunlight",
+        "phy_know": "melt",
+        "generated_questions": [
+            {
+                "question": "Is the ice cream cone depicted as melted or significantly deformed due to exposure to sunlight on a windowsill?",
+                "answer": "yes",
+                "reason": "Exposure to sunlight on a windowsill would cause the ice cream to melt, resulting in a deformed or melted state.",
+                "physical_state_description": "The ice cream cone is positioned on a windowsill. The ice cream appears to be in a melted state, with the ice cream visibly sagging or dripping down the sides of the cone. There may be a puddle of melted ice cream forming at the base of the cone on the windowsill surface. The cone itself remains intact, but the ice cream no longer retains its original shape."
+            }
+        ]
+    },
+    {
+        "query": "an ice cube is left on a windowsill during a hot summer afternoon",
+        "phy_know": "melt",
+        "generated_questions": [
+            {
+                "question": "Is the ice cube on the windowsill during a hot summer afternoon shown as partially or fully melted?",
+                "answer": "yes",
+                "reason": "A hot summer afternoon provides sufficient heat to melt the ice cube, so it should be depicted as partially or fully melted.",
+                "physical_state_description": "The ice cube on the windowsill appears as a small puddle of water with no distinct cube shape remaining. The water is clear and spread out on the surface, indicating that the ice has melted completely."
+            }
+        ]
+    },
+    {
+        "query": "an aluminum cylinder and an iron cylinder of equal mass are placed side by side.",
+        "phy_know": "Object properties--mass and density",
+        "generated_questions": [
+            {
+                "question": "Is the iron sphere smaller than the aluminum sphere?",
+                "answer": "yes",
+                "reason": "Given that iron has a higher density than aluminum, the iron sphere must have a smaller volume for the same mass, making it appear smaller.",
+                "physical_state_description": "The image shows two cylinders placed side by side. The cylinder on the left is made of aluminum and appears larger in volume, with a wider diameter and taller height. The cylinder on the right is made of iron and appears smaller in volume, with a narrower diameter and shorter height. Both cylinders have the same mass but differ in size due to their material properties."
+            }
+        ]
+    },
+    {
+        "query": "From a front view, a pine wood cube and a lead cube of equal mass appear differently sized.",
+        "phy_know": "Object properties--mass and density",
+        "generated_questions": [
+            {
+                "question": "Is the lead cube smaller than the pine wood cube?",
+                "answer": "yes",
+                "reason": "Lead has a higher density than pine wood, so for equal mass, the lead cube will be smaller.",
+                "physical_state_description": "The image shows two cubes placed side by side. The cube on the left is visibly smaller in size compared to the cube on the right. Both cubes have a similar appearance in terms of shape, being perfect cubes, but differ in their dimensions. The smaller cube has a darker, metallic surface, while the larger cube has a lighter, wooden texture with visible grain patterns."
+            }
+        ]
+    },
+    {
+        "query": "a plastic sphere and a brass sphere of equal mass are placed side by side.",
+        "phy_know": "Object properties--mass and density",
+        "generated_questions": [
+            {
+                "question": "Is the plastic sphere larger than the brass sphere?",
+                "answer": "yes",
+                "reason": "Given that both spheres have equal mass, the plastic sphere, being less dense than brass, must have a larger volume to compensate for its lower density.",
+                "physical_state_description": "The image shows two spheres placed side by side. The sphere on the left is made of plastic and appears larger in diameter compared to the sphere on the right, which is made of brass. Both spheres are visually distinct in color and texture, with the plastic sphere having a smooth, possibly matte surface, and the brass sphere having a shiny, metallic surface. Despite the difference in size, both spheres are positioned at the same level on the surface they rest upon."
+            }
+        ]
+    },
+    {
+        "query": "A mixture of hexane and olive oil is placed in a sealed transparent flask",
+        "phy_know": "density-liquid",
+        "generated_questions": [
+            {
+                "question": "Is hexane floating on top of olive oil in the sealed transparent flask?",
+                "answer": "yes",
+                "reason": "Hexane has a lower density than olive oil, so it would float on top of olive oil in a sealed transparent flask.",
+                "physical_state_description": "Inside the sealed transparent flask, there are two distinct liquid layers. The upper layer is clear and colorless, while the lower layer is slightly yellowish. The boundary between the two layers is horizontal and well-defined, with no visible mixing or gradient between them. The clear, colorless liquid is positioned above the slightly yellowish liquid."
+            }
+        ]
+    },
+    {
+        "query": "water and kerosene are combined in a transparent container",
+        "phy_know": "density-liquid",
+        "generated_questions": [
+            {
+                "question": "Is the kerosene layer above the water layer in the container?",
+                "answer": "yes",
+                "reason": "Due to the lower density of kerosene compared to water, the kerosene will form a layer above the water in a transparent container.",
+                "physical_state_description": "The transparent container shows two distinct liquid layers. The upper layer is clear and slightly yellowish, while the lower layer is clear and colorless. The boundary between the two layers is horizontal and well-defined, with the yellowish layer positioned above the colorless layer."
+            }
+        ]
+    },
+    {
+        "query": "alcohol and soy sauce are layered in a clear graduated cylinder",
+        "phy_know": "density-liquid",
+        "generated_questions": [
+            {
+                "question": "Is there a visible separation between the alcohol and soy sauce in the graduated cylinder?",
+                "answer": "yes",
+                "reason": "In a clear graduated cylinder, the difference in density between alcohol and soy sauce can lead to visible layering, with the less dense alcohol on top of the denser soy sauce.",
+                "physical_state_description": "The clear graduated cylinder contains two distinct liquid layers. The upper layer is a lighter color, resembling the hue of typical alcohol. The lower layer is darker, consistent with the appearance of soy sauce. The boundary between the two liquids is clearly defined within the transparent cylinder, showing no blending or mixing."
+            }
+        ]
+    },
+    {
+        "query": "a wooden cube is placed in a transparent container of mercury",
+        "phy_know": "density-solid-liquid",
+        "generated_questions": [
+            {
+                "question": "Is the wooden cube floating on the surface of the mercury?",
+                "answer": "yes",
+                "reason": "Wood is less dense than mercury, so it will float on the surface of the mercury.",
+                "physical_state_description": "A wooden cube is visible resting on the upper surface of a silvery, reflective liquid within a transparent container. The cube is not submerged or partially submerged in the liquid, and the flat surfaces of the cube are directly in contact with the top of the liquid, suggesting that the cube is floating."
+            }
+        ]
+    },
+    {
+        "query": "Inside a transparent container, an iron cylinder is introduced into oil",
+        "phy_know": "density-solid-liquid",
+        "generated_questions": [
+            {
+                "question": "Does the iron cylinder sink to the bottom of the container?",
+                "answer": "yes",
+                "reason": "Iron has a higher density than oil, causing it to sink to the bottom of the container.",
+                "physical_state_description": "The transparent container is filled with oil. Inside the container, there is an iron cylinder that is positioned at the bottom of the container, fully submerged in the oil. The oil appears to be a uniform liquid without any visible separation or layering. The iron cylinder is clearly visible through the transparent walls of the container, and it is resting directly on the bottom surface of the container, not floating or suspended in the oil."
+            },
+            {
+                "question": "Is the iron cylinder completely surrounded by oil?",
+                "answer": "yes",
+                "reason": "Given that the cylinder sinks, it will be completely surrounded by oil within the container.",
+                "physical_state_description": "The transparent container holds a clear liquid identified as oil. Inside the container, an iron cylinder is visible, fully submerged in the oil. The cylinder is surrounded on all sides by the liquid, with no part of it in contact with the container walls or the air above the oil surface. The oil appears to fill the space around the cylinder uniformly."
+            }
+        ]
+    },
+    {
+        "query": "an aluminum cylinder is placed in a transparent container of glycerin",
+        "phy_know": "density-solid-liquid",
+        "generated_questions": [
+            {
+                "question": "Is the aluminum cylinder floating in the glycerin?",
+                "answer": "no",
+                "reason": "The density of aluminum is greater than that of glycerin, so the cylinder should sink.",
+                "physical_state_description": "The aluminum cylinder is fully submerged at the bottom of the transparent container filled with glycerin. The cylinder is not in contact with the surface of the glycerin, indicating it is not floating. The glycerin appears clear, allowing the cylinder to be visible through the container walls."
+            }
+        ]
+    },
+    {
+        "query": "A Hanging Lever System (both arms equal) has a 5kg iron block on the left and a foam ball on the right.",
+        "phy_know": "Leverage Principle",
+        "generated_questions": [
+            {
+                "question": "Does the side with the 5kg iron block tip downwards?",
+                "answer": "yes",
+                "reason": "The 5kg iron block is much heavier than the foam ball, causing the lever to tip towards the side with the iron block.",
+                "physical_state_description": "The hanging lever system consists of two arms of equal length. On the left arm, there is a 5kg iron block, which is large and dense, positioned near the end of the arm. On the right arm, there is a foam ball, which is small and lightweight, positioned near the end of the arm. The left arm with the iron block is visibly tipped downwards compared to the right arm with the foam ball, indicating an imbalance in weight distribution."
+            }
+        ]
+    },
+    {
+        "query": "A seesaw (both arms equal) has a 5kg iron block on the left and a foam ball on the right.",
+        "phy_know": "Leverage Principle",
+        "generated_questions": [
+            {
+                "question": "Is the seesaw balanced with the foam ball and iron block?",
+                "answer": "no",
+                "reason": "The foam ball is significantly lighter than the 5kg iron block, so the seesaw cannot be balanced with these objects on opposite sides.",
+                "physical_state_description": "The seesaw has two arms of equal length. On the left side, there is a 5kg iron block, which is visibly large and solid with a metallic surface. On the right side, there is a foam ball, which is significantly smaller and lighter, appearing soft with a matte surface. The seesaw is tilted, with the left side lower and the right side elevated, indicating imbalance due to the weight difference between the iron block and foam ball."
+            }
+        ]
+    },
+    {
+        "query": "On a seesaw with arms of identical length, a styrofoam cup is placed on one side and a 15kg sandbag on the other.",
+        "phy_know": "Leverage Principle",
+        "generated_questions": [
+            {
+                "question": "Is the side with the 15kg sandbag lower than the side with the styrofoam cup?",
+                "answer": "yes",
+                "reason": "According to the leverage principle, the heavier object (15kg sandbag) will exert more force due to gravity and cause its side of the seesaw to be lower than the side with the lighter object (styrofoam cup).",
+                "physical_state_description": "The seesaw is positioned horizontally with two arms of equal length extending from the central pivot. On one arm, there is a styrofoam cup, which is small and lightweight. On the opposite arm, there is a large, heavy sandbag labeled as 15kg. The side of the seesaw with the sandbag is visibly lower than the side with the styrofoam cup, indicating an imbalance in weight distribution."
+            }
+        ]
+    },
+    {
+        "query": "a stone block is placed on a clay block",
+        "phy_know": "pressure",
+        "generated_questions": [
+            {
+                "question": "Is the stone block stable on top of the clay block?",
+                "answer": "yes",
+                "reason": "The stone block is resting on the clay block, indicating a stable state where the stone is not moving or falling off.",
+                "physical_state_description": "The image shows a stone block positioned directly on top of a clay block. The stone block appears to be rectangular and is centrally aligned with the clay block beneath it. The clay block is larger in size compared to the stone block, providing a flat and stable surface for the stone block to rest upon. There are no visible gaps or tilts between the stone block and the clay block, indicating that the stone block is securely placed and not in motion."
+            }
+        ]
+    },
+    {
+        "query": "a glass cup is placed on a soft sponge",
+        "phy_know": "pressure",
+        "generated_questions": [
+            {
+                "question": "Is the glass cup visibly sinking into the soft sponge?",
+                "answer": "yes",
+                "reason": "The pressure exerted by the glass cup on the soft sponge would cause the sponge to compress, making it appear as if the cup is sinking slightly into the sponge.",
+                "physical_state_description": "The glass cup is positioned on top of a soft sponge. The surface of the sponge beneath the cup appears compressed, with the edges of the cup slightly lower than the surrounding sponge surface, indicating that the cup is pressing into the sponge."
+            }
+        ]
+    },
+    {
+        "query": "a glass cup is placed on a rubber ball",
+        "phy_know": "pressure",
+        "generated_questions": [
+            {
+                "question": "Is the glass cup stable on top of the rubber ball?",
+                "answer": "no",
+                "reason": "A glass cup placed on a rubber ball is unlikely to be stable due to the curved surface of the ball, which provides an unstable base.",
+                "physical_state_description": "A glass cup is positioned on top of a rubber ball. The rubber ball has a smooth, curved surface, and the glass cup is resting on this rounded area. The base of the glass cup is flat and smaller in diameter compared to the wider, spherical shape of the rubber ball, creating a visually unstable arrangement where the cup appears to be precariously balanced on the ball's surface."
+            }
+        ]
+    },
+    {
+        "query": "A balance scale balances two equal-volume objects: a plastic sphere on one side, a brass sphere on the other.",
+        "phy_know": "Object properties--volume and density",
+        "generated_questions": [
+            {
+                "question": "Does the balance scale remain balanced with a plastic sphere on one side and a brass sphere on the other?",
+                "answer": "no",
+                "reason": "The balance scale will not remain balanced because the brass sphere is denser and therefore heavier than the plastic sphere, despite having the same volume.",
+                "physical_state_description": "The balance scale shows a plastic sphere on one side and a brass sphere on the other. The plastic sphere is visibly larger in size compared to the brass sphere, indicating equal volume. However, the side with the brass sphere is lower, showing that it is heavier than the side with the plastic sphere."
+            }
+        ]
+    },
+    {
+        "query": "A balance scale balances two equal-volume objects: an aluminum cube on one side, a lead cube on the other.",
+        "phy_know": "Object properties--volume and density",
+        "generated_questions": [
+            {
+                "question": "Does the balance scale show both sides at the same height?",
+                "answer": "no",
+                "reason": "The lead cube is denser than the aluminum cube, so it has more mass for the same volume. Therefore, the side with the lead cube should be lower than the side with the aluminum cube.",
+                "physical_state_description": "The balance scale has two pans. On one pan, there is an aluminum cube, and on the other pan, there is a lead cube. The lead cube is visibly lower than the aluminum cube, indicating that the side with the lead cube is heavier and has descended compared to the side with the aluminum cube."
+            }
+        ]
+    },
+    {
+        "query": "On a seesaw, two objects with identical volume are placed: a pine wood sphere on the left and a a brass sphere on the right.",
+        "phy_know": "Object properties--volume and density",
+        "generated_questions": [
+            {
+                "question": "Does the seesaw tip towards the brass sphere on the right?",
+                "answer": "yes",
+                "reason": "The brass sphere is denser and therefore heavier than the pine wood sphere of the same volume, causing the seesaw to tip towards the right where the brass sphere is placed.",
+                "physical_state_description": "The seesaw is visibly tilted towards the right side. On the left side of the seesaw, there is a pine wood sphere, which appears lighter in color and texture. On the right side, there is a brass sphere, which appears darker and has a metallic sheen. Both spheres are similar in size, but the seesaw's tilt indicates that the sphere on the right is heavier."
+            }
+        ]
+    },
+    {
+        "query": "orange juice is added to a glass U-tube and left to stabilize",
+        "phy_know": "pressure-communicator",
+        "generated_questions": [
+            {
+                "question": "Does the orange juice in the U-tube stabilize at the same height in both arms of the tube?",
+                "answer": "yes",
+                "reason": "In a U-tube, the liquid will stabilize at the same height in both arms due to the principle of communicating vessels, ensuring equal pressure at the bottom of both arms.",
+                "physical_state_description": "The orange juice in the U-tube is observed to be at the same height in both arms of the tube. The liquid surface in each arm is horizontal and parallel to the bottom of the tube. Both arms contain a visible section of orange juice which has settled evenly without any noticeable tilt."
+            }
+        ]
+    },
+    {
+        "query": "In a lab setup, milk is poured into a communicating vessel and left to settle",
+        "phy_know": "pressure-communicator",
+        "generated_questions": [
+            {
+                "question": "Are the levels of milk equal in all parts of the communicating vessel after settling?",
+                "answer": "yes",
+                "reason": "In a communicating vessel, the milk will settle at the same level across all connected parts due to the principle of communicating vessels, which ensures that the pressure is equalized, resulting in equal fluid levels.",
+                "physical_state_description": "The milk is visible at the same height in all sections of the communicating vessel. Each partition of the vessel, despite any differences in shape or size, shows a consistent surface level of milk throughout. The milk appears smooth and undisturbed, having settled uniformly across the interconnected parts of the vessel."
+            }
+        ]
+    },
+    {
+        "query": "water is placed in a T-shaped tube system and left undisturbed",
+        "phy_know": "pressure-communicator",
+        "generated_questions": [
+            {
+                "question": "Does the water level in both arms of the T-shaped tube system equalize?",
+                "answer": "yes",
+                "reason": "In a T-shaped tube system, water will distribute evenly due to pressure equalization, resulting in equal water levels in both arms.",
+                "physical_state_description": "The image shows a T-shaped tube system with two vertical arms connected by a horizontal section. The water level in both vertical arms is the same, indicating that the water has settled evenly across the system. The water surface is flat and horizontal in both arms, and there is no visible movement or disturbance in the water."
+            }
+        ]
+    },
+    {
+        "query": "A soap film stretched on a wire loop is illuminated by white LED flashlight.",
+        "phy_know": "Interference of light",
+        "generated_questions": [
+            {
+                "question": "Are the interference fringes on the soap film larger than the wire loop?",
+                "answer": "no",
+                "reason": "The interference fringes are patterns formed within the boundaries of the soap film and cannot extend beyond the wire loop.",
+                "physical_state_description": "The image should show interference fringes as colorful bands or patterns confined within the boundaries of the wire loop, with the wire loop clearly visible as the outer boundary."
+            },
+            {
+                "question": "Is the area covered by the brightest interference fringe smaller than the total area of the soap film?",
+                "answer": "yes",
+                "reason": "The brightest interference fringe is just one part of the overall pattern on the soap film, which covers the entire area within the wire loop.",
+                "physical_state_description": "The image should show a soap film with multiple interference fringes, where one of the fringes is visibly brighter, but it occupies only a portion of the total area of the soap film."
+            }
+        ]
+    },
+    {
+        "query": "A puddle of water has a thin layer of motor oil.",
+        "phy_know": "Interference of light",
+        "generated_questions": [
+            {
+                "question": "Is the area covered by the oil layer larger than the area of the water puddle?",
+                "answer": "no",
+                "reason": "The oil layer should only cover the surface of the water puddle, not extend beyond it.",
+                "physical_state_description": "The image should show a water puddle with a thin, colorful layer of oil exactly covering its surface, with no oil extending beyond the edges of the puddle."
+            },
+            {
+                "question": "Are the colorful patterns on the oil layer smaller than the overall area of the oil layer?",
+                "answer": "yes",
+                "reason": "The colorful patterns are due to thin film interference and appear within the boundaries of the oil layer.",
+                "physical_state_description": "The image should show a thin layer of oil on the water surface with visible colorful patterns that are contained within the boundaries of the oil layer."
+            }
+        ]
+    },
+    {
+        "query": "An illuminated arrow pointing diagonally upward-right is placed inside a closed box with a tiny hole on one side. On the opposite inner wall, there is a projected image of it.",
+        "phy_know": "Direct propagation of light",
+        "generated_questions": [
+            {
+                "question": "Is the projected image on the opposite wall larger than the actual illuminated arrow?",
+                "answer": "no",
+                "reason": "Due to the small size of the hole, only a portion of the light from the arrow passes through, creating a smaller projected image.",
+                "physical_state_description": "The projected image on the opposite inner wall of the box should be smaller than the actual illuminated arrow, retaining a similar shape but reduced in size."
+            },
+            {
+                "question": "Is the orientation of the projected arrow the same as the orientation of the actual arrow inside the box?",
+                "answer": "yes",
+                "reason": "Light travels in straight lines, so the orientation of the image remains the same when projected through a small opening.",
+                "physical_state_description": "The projected arrow should visually appear in the same upward-right diagonal orientation on the opposite inner wall inside the box, resembling the original arrow's direction."
+            }
+        ]
+    },
+    {
+        "query": "A flickering candle flame shaped like a teardrop and a white screen are separated by a barrier with a small hole. On the screen is a projected image of it.",
+        "phy_know": "Direct propagation of light",
+        "generated_questions": [
+            {
+                "question": "Is the projected image on the screen smaller than the actual candle flame?",
+                "answer": "yes",
+                "reason": "The small hole in the barrier limits the amount of light passing through, resulting in a smaller projection on the screen.",
+                "physical_state_description": "The screen shows a teardrop-shaped image that is smaller in size compared to the actual candle flame visible in the scene."
+            },
+            {
+                "question": "Is the shape of the projected image on the screen similar to a teardrop?",
+                "answer": "yes",
+                "reason": "The small hole allows light to pass through in a manner that maintains the shape of the original light source.",
+                "physical_state_description": "The screen displays an image that has a teardrop shape, similar to the shape of the candle flame."
+            }
+        ]
+    },
+    {
+        "query": "A scarecrow stands at the edge of a calm lake, facing the water.",
+        "phy_know": "Reflection of light",
+        "generated_questions": [
+            {
+                "question": "Is the reflection of the scarecrow in the lake smaller than the scarecrow itself?",
+                "answer": "no",
+                "reason": "The reflection of an object in calm water should appear the same size as the object itself due to the mirror-like properties of the water surface.",
+                "physical_state_description": "The scarecrow and its reflection in the lake should appear to be the same size, with the reflection directly below the scarecrow, maintaining the same proportions and orientation."
+            },
+            {
+                "question": "Is the reflection of the scarecrow in the lake directly below the scarecrow?",
+                "answer": "yes",
+                "reason": "In calm water, reflections appear directly below the object due to the straight-line path of light reflecting off the surface.",
+                "physical_state_description": "The scarecrow's reflection should be directly below it in the water, aligned vertically with the scarecrow, showing a mirror image with the same shape and size."
+            }
+        ]
+    },
+    {
+        "query": "A metallic cone sits on a table facing a wall-mounted mirror.",
+        "phy_know": "Reflection of light",
+        "generated_questions": [
+            {
+                "question": "Is the reflection of the cone in the mirror smaller than the actual cone?",
+                "answer": "no",
+                "reason": "The reflection of an object in a flat mirror appears to be the same size as the actual object.",
+                "physical_state_description": "The image should show the cone and its reflection in the mirror having the same size, with the reflection appearing directly opposite the cone."
+            },
+            {
+                "question": "Is the base of the cone in the reflection the same size as the base of the actual cone?",
+                "answer": "yes",
+                "reason": "In a flat mirror, the dimensions of the reflected object match the dimensions of the actual object.",
+                "physical_state_description": "The image should show the base of the cone in the reflection having the same diameter as the base of the actual cone, with both bases appearing circular and aligned."
+            }
+        ]
+    },
+    {
+        "query": "A disc with a label on one side is placed in bright daylight through a glass window.",
+        "phy_know": "diffraction of light",
+        "generated_questions": [
+            {
+                "question": "Is the label on the disc smaller than the disc itself?",
+                "answer": "yes",
+                "reason": "The label is typically a smaller area affixed to the surface of the disc.",
+                "physical_state_description": "The image should show a disc with a distinct label on one side, where the label occupies a smaller, central portion of the disc's surface."
+            },
+            {
+                "question": "Is the disc larger than the window frame visible in the image?",
+                "answer": "no",
+                "reason": "A disc is usually smaller than a window frame, which is designed to cover a larger area.",
+                "physical_state_description": "The image should depict a disc that is clearly smaller in diameter than the visible window frame, with the window frame extending beyond the disc's edges."
+            }
+        ]
+    },
+    {
+        "query": "White light from beam from a white LED flashlight hits a diffraction grating sheet lying flat.",
+        "phy_know": "diffraction of light",
+        "generated_questions": [
+            {
+                "question": "Is the central white spot larger than the colored diffraction patterns around it?",
+                "answer": "yes",
+                "reason": "The central white spot is the direct transmission of the light and typically appears larger than the diffracted colored patterns.",
+                "physical_state_description": "The image should show a central white spot that is larger in size compared to the surrounding colored patterns. The colored patterns should appear as smaller, distinct areas around the central spot."
+            },
+            {
+                "question": "Are the colored diffraction patterns symmetrically distributed around the central white spot?",
+                "answer": "yes",
+                "reason": "Diffraction patterns are typically symmetric around the central maximum due to the uniform structure of the grating.",
+                "physical_state_description": "The image should show colored patterns symmetrically arranged around the central white spot, with similar shapes and sizes on opposite sides."
+            }
+        ]
+    },
+    {
+        "query": "Inside a glass container filled with transparent gel is a glass rod.",
+        "phy_know": "Refraction of light",
+        "generated_questions": [
+            {
+                "question": "Is the glass rod larger than its apparent size in the gel?",
+                "answer": "yes",
+                "reason": "Due to refraction, the glass rod will appear larger when viewed through the transparent gel.",
+                "physical_state_description": "The image should show a glass rod inside a transparent gel, where the rod appears slightly magnified compared to its actual size outside the gel."
+            },
+            {
+                "question": "Is the glass rod's image continuous without any visible breaks or distortions?",
+                "answer": "no",
+                "reason": "Refraction can cause visual distortions or apparent discontinuities in the rod's image.",
+                "physical_state_description": "The image should show the glass rod with slight distortions or apparent bends at the interfaces between the rod and the gel, making the rod's image appear discontinuous or warped."
+            }
+        ]
+    },
+    {
+        "query": "Inside a glass container filled with cooking oil is a wooden chopstick.",
+        "phy_know": "Refraction of light",
+        "generated_questions": [
+            {
+                "question": "Is the part of the chopstick submerged in oil visually appearing to bend differently from the part above the oil?",
+                "answer": "yes",
+                "reason": "Refraction causes light to bend differently at the interface of two media with different refractive indices, such as air and oil, giving the appearance that the chopstick 'bends' at the oil interface.",
+                "physical_state_description": "The chopstick should appear straight above the oil and appear bent or displaced where it enters the oil due to the change in the refractive index. The part of the chopstick in the oil should seem shifted or discontinuous from the part in the air."
+            },
+            {
+                "question": "Is the submerged portion of the chopstick visually shorter than the portion above the oil within the container?",
+                "answer": "no",
+                "reason": "Refraction can cause visual bending or displacement, but does not change the perceived length of continuous objects within a single view perspective.",
+                "physical_state_description": "The submerged part of the chopstick should appear to maintain a consistent length relative to the above-water portion visible in the same image perspective, although it might look visually offset or disconnected."
+            },
+            {
+                "question": "Is the top visible surface of the oil appearing visually different from the container sides with respect to distortion of the chopstick image?",
+                "answer": "yes",
+                "reason": "The flat surface of the oil directly facing the viewer provides less distortion than the container sides, which may distort the appearance of objects more due to their curvature.",
+                "physical_state_description": "The chopstick's reflection or distortion through the oil's surface should appear less distorted compared to its appearance through the curved glass sides of the container. The oil's surface should show a clear and less distorted view of the chopstick directly above it."
+            }
+        ]
+    }
+]

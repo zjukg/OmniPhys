@@ -1,0 +1,14 @@
+torch>=2.1.0
+diffusers>=0.32.0
+transformers>=4.44.0
+accelerate
+safetensors
+pillow
+numpy
+tqdm
+openai>=1.0.0
+tenacity
+platformdirs
+matplotlib
+requests
+qwen-vl-utils

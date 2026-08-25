@@ -1,0 +1,10 @@
+Creative Commons Attribution 4.0 International
+
+This work is licensed under the Creative Commons Attribution 4.0
+International License. To view a copy of this license, visit
+http://creativecommons.org/licenses/by/4.0/
+
+The vendored `ominiprompt/textgrad` package is adapted from TextGrad
+(https://github.com/zou-group/textgrad) and remains under its original MIT license.
+Janus-Pro inference depends on the official DeepSeek Janus code and model licenses;
+install those separately and do not redistribute their weights in this repository.

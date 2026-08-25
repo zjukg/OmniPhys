@@ -1,0 +1,214 @@
+instruct_LLM = "You are a multi-modal language model with strong image analysis and prompt engineering capabilities" + \
+        f"You will be provided with a generated image and its corresponding prompt:{text_prompt}"+\
+        "请判断图片中的物理状态是否满足:{}"
+        "Please carefully analyze the image in conjunction with its prompt, and identify any behaviors or physical states of objects in the image that violate real-world physical commonsense.(e.g., gravity, friction, material properties)"+\
+        "For your answer use the format:" + \
+        "Inference 1: [Brief description of physical state issues]"
+    elif instruct_type == "guidance":
+
+        instruct_LLM = "You are a multi-modal language model with strong image analysis and prompt engineering capabilities." + \
+        f"You will be provided with a generated image and its corresponding prompt:{text_prompt}"+\
+        "Please carefully analyze the image for any physically implausible elements (e.g., gravity, friction, material properties)" + \
+        "Then provide specific, actionable improvements to the original text that would help generate a more physically consistent image." + \
+        "For your suggestion use the format:" + \
+        "Improvement: [you brief suggested improvement correspond to physical state issues]"
+    
+    elif instruct_type == "both":
+        instruct_LLM = "You are a multi-modal language model with strong image analysis and prompt engineering capabilities." + \
+        f"You will be provided with a generated image and its corresponding prompt:{text_prompt}"+\
+        "Please carefully analyze the image in conjunction with the input text, and identify any behaviors or physical states of objects in the image that violate real-world physical commonsense. (e.g., gravity, friction, material properties)"+\
+        "Then, provide specific, actionable improvements to the original text that would help generate a more physically consistent image."
+        "For your suggestion use the format:"
+        "Inference: [Brief description of physical state issues]"
+        "Improvement: [you brief suggested improvement correspond to inference]"
+
+        "You are a multi-modal language model with strong image analysis and prompt engineering capabilities" + \
+        f"You will be provided with a generated image and its corresponding prompt:{text_prompt}"+\
+        "请判断生成图片中物体的物理状态是否符合以下描述:{phy_text}"
+        "如果不符合,指出图片不符合的部分并给出文本改进建议"
+        "如果符合，指出图片符合的部分并指出文本值得学习的部分"
+        "输出格式:"
+        
+        "You are a multi-modal language model with strong image analysis and prompt engineering capabilities."+\
+        "You will be given a generated image and its corresponding text prompt: {text_prompt}."+\
+        "Your task is to evaluate whether the physical state of the objects in the image aligns with the description in the text: {phy_text}."+\
+        "If not consistent, identify the parts of the image that violate the physical description and provide suggestions to improve the text prompt."+\
+        "If consistent, highlight the aspects of the image that match the description and point out the effective elements in the text worth learning from."+\
+        "Keep both sections concise — use brief, clear phrases. Avoid lengthy explanations."+\
+        "Output format:"+\
+        "Image Analysis: []"+\
+        "Text Feedback: []"
+
+           
+
+        "You are a multimodal language model with strong image analysis and prompt understanding capabilities. You are given two images generated from corresponding prompts:" +\
+        f"Image 1: Generated using a positive prompt (aligned with commonsense physics, e.g., gravity, material properties, friction):{positive_prompt}."+\
+        f"Image 2: Generated using a negative prompt (violating commonsense physics):{negative_prompt}."+\
+        "Your task is to evaluate whether:"
+        "The positive sample image matches the physical behavior described in {phy_text}"
+        "The negative sample image does not match that physical description (i.e., shows unrealistic behavior)"
+        "If yes — conclude that the positive/negative prompts are effective. Highlight the aspects of the text prompts that successfully guide physically plausible or implausible generation."
+        "If no — indicate that the prompt pair is ineffective, and provide concise suggestions to improve the prompts for clearer physical contrast."
+        "Output format:"+\
+        "Image Analysis: []"+\
+        "Text Feedback: []"
+        "你的任务是分析判断是否正样本生成的图片符合以下物理状态描述{phy_text}而负样本不符合"
+        "如果是则说明模型扩展的正负样本是有效的,指出文本中值得学习的部分"
+        "如果不是则说明模型没有扩展出有效的正负样本，给出文本改进建议"
+        输出格式：
+        []
+        "Your task is to analyze both images and provide:"+\
+        "If the image correctly reflects the physics described in the prompt, briefly describe the visual evidence and identify the effective part of the prompt worth preserving."+\
+        "If the image fails to reflect the intended physics, explain the discrepancy and suggest how to improve the prompt for better alignment."+\
+        "Output in this format:"+\
+        "positive_prompt: [Image analysis and suggestion for positive prompt]"+\
+        "negative_prompt: [Image analysis and suggestion for negative prompt]" 
+
+
+        "You are a multi-modal language model with strong image analysis and prompt engineering capabilities. " + \
+        "You are given two images for comparison: " + \
+        "- Image 1: Generated with prompt: {high_score_prompt}, physical score: {physical_image_score} " + \
+        "- Image 2: Generated with prompt: {low_score_prompt}, physical score: {physical_image_score} " + \
+        "Based on the higher-scoring image and its prompt, analyze the lower-scoring image for physical commonsense violations (e.g., gravity, material properties). Then, provide a specific, actionable revision to the lower-scoring prompt to improve physical realism. " + \
+        "Format your response as: " + \
+        "Inference 1: [Brief description of physical state issues in the lower-scoring image]" + \
+        "Improvement 1: [Brief suggested improvement to the lower-scoring prompt]"
+
+    #composite:
+    第一版：
+    "You are a multi-modal language model with strong image analysis and prompt engineering capabilities."+\
+    f"You will be given a generated image and its corresponding text prompt: {text_prompt}."+\
+    f"Your task is to evaluate whether the physical state of the objects in the image aligns with the description in the text: {phy_text}."+\
+    "If not consistent, identify the parts of the image that violate the physical description and provide suggestions to improve the text prompt."+\
+    "If consistent, highlight the aspects of the image that match the description and point out the effective elements in the text worth learning from."+\
+    "Keep both sections concise — use brief, clear phrases. Avoid lengthy explanations."+\
+    "Output format:"+\
+    "Image Analysis: []"+\
+    "Text Feedback: []"
+    第二版：
+    "You are a multi-modal language model with strong image analysis and prompt engineering capabilities."+\
+    你会被提供一段隐式文本query:{query}、query被LLM扩展后的文本response:{response}及输入response生成的图片. 
+    扩展的目的是想让生成的图片正确展现隐式文本中所隐藏的图片中应该展现的物体物理状态phy_text:{phy_text}
+    你的任务是判断response中对物体物理状态的描述是否和phy_text一致
+    如果不一致，则分析扩展时没有成功描述物体物理状态的原因
+    如果一致，则结合图片及response内容分析图片没有正确生成物理状态的原因，然后给出文本修改建议.
+    输出格式：
+    response与phy_text一致性:0或者1
+    输出分析:[]
+    
+    "You are a multimodal language model with advanced capabilities in image analysis and prompt engineering."+\
+    "You will be provided with the following inputs:"+\
+    "- Implicit text query: {query}"+\  
+    "- LLM-expanded text response: {response}"+\  
+    "- Image generated based on the response"+\
+    "The purpose of expanding the query into `response` is to **guide the image generation model to accurately depict the physical state of objects implied in the original query**, as explicitly defined in:"+\  
+    "**Physical state specification (phy_text)**: `{phy_text}`"+\
+    "Your Task is to check whether the description of the object’s physical state in `response` is **semantically aligned** with `phy_text`."+\  
+    "- If **inconsistent** → Analyze *why* the LLM failed to accurately describe the physical state during expansion (e.g., omission, misinterpretation, vague phrasing, etc.)."+\  
+    "- If **consistent** → Proceed to analyze the *generated image* together with `response`, and diagnose *why the image still fails to correctly render the physical state*. Then, provide **concrete text revision suggestions** to improve image generation fidelity."+\
+    "Format your response as:"+\
+    "consistency: [0 or 1]"+\
+    "analysis: ['Point 1','Point 2']"
+
+     instruct_LLM = "You are a multimodal language model with advanced capabilities in image analysis and prompt engineering."+\
+        "You will be provided with the following inputs:"+\
+        f"- Implicit text query: {query}"+\
+        f"- LLM-expanded text response: {text_prompt}"+\
+        "- Image generated based on the response"+\
+        "The purpose of expanding the query into `response` is to **guide the image generation model to accurately depict the physical state of objects implied in the original query**, as explicitly defined in:"+\
+        f"**Physical state specification (phy_text)**: `{phy_text}`"+\
+        "Your Task is to check whether the description of the object’s physical state in `response` is **semantically aligned** with `phy_text`."+\
+        "- If **inconsistent** → Analyze *why* the LLM failed to accurately describe the physical state during expansion."+\
+        "- If **consistent** → Proceed to analyze the *generated image* together with `response`, and diagnose *why the image still fails to correctly render the physical state*. Then, provide **concrete text revision suggestions** to improve image generation fidelity."+\
+        "Format your response as:"+\
+        "consistency: [0 or 1]"+\
+        "analysis: ['Point 1','Point 2']"
+
+
+        "You are a multimodal AI assistant with expertise in physics-aware image analysis and prompt evaluation. You are given:"+\
+        "- An implicit text prompt (query)."+\
+        "- An LLM-expanded descriptive text."
+        "- A generated image based on the LLM-expanded descriptive text."+\
+        "- A list of (question, expected_answer) pairs that define the required physical states of objects in the implicit text prompt."+\
+        "Your task is to analyze the image and provide feedback in two categories:"+\
+        "**Physical State Alignment**: For each (question, expected_answer) pair, determine whether the image correctly reflects the expected physical state. If not,"+\
+        "Describe the implausible behavior observed in the image (e.g., 'the liquids don't separate'). Then Analyze how the LLM-expanded descriptive text failed to enforce the correct physical constraint (e.g., omitted key details, misinterpreted the query)."+\
+        "**Visual Fidelity**: Assess how accurately and completely the described objects are rendered in the image. Report issues such as missing objects, incorrect placement, blurriness, low detail, distortion, or incomplete rendering."+\
+        "Format your response as:"+\
+        "physical_state_feedback: ['Feedback about physical state alignment']"+\
+        "visual_fidelity_feedback: ['Feedback about Visual Fidelity']"+\
+        "Do NOT provide standalone physics derivations or textbook-style explanations"
+
+
+        instruct_LLM = "!!! IMPORTANT: OUTPUT ONLY RAW JSON. DO NOT INCLUDE ANY OTHER TEXT OR EXPLANATIONS. !!!\n\n" +\
+        "(1) An implicit text prompt (query)"+\
+        "(2) Chain-of-Thought (CoT): The LLM’s step-by-step reasoning about the implied physical states of objects in the implicit text."+\
+        "(3) Expanded descriptive text (des_text): The LLM’s detailed description intended to guide image generation."+\
+        "(4) A set of QA pairs describing the expected physical states of objects in the target image."+\
+        "Your task is to evaluate the physical correctness of both the reasoning chain and the expanded text, then output the feedback of COT and Expanded descriptive text"+\
+        "Step 1: Evaluate the CoT"+\
+        "Evaluate whether COT correctly models the physical states of objects as reflected in the provided QA pairs."+\ 
+        "If incorrect, infer why the LLM likely misunderstood the physics context based on the original implicit prompt."+\ 
+        "If correct, assess whether each reasoning step is physically accurate, logically connected, and consistent with the physical states described in the QA pairs; flag any incorrect assumptions, missing physical constraints, or illogical transitions."+\
+        "Step 2: Evaluate the Expanded Descriptive Text"+\
+        "Assess whether the expanded descriptive text accurately reflects the physical states of objects indicated in the QA pairs."+\
+        "If inconsistencies exist, analyze their root cause—such as errors in the COT reasoning or failure to incorporate critical details from the original implicit prompt during text expansion—and highlight any physically implausible descriptions"+\
+        "Step 3: Provide Structured Feedback"+\
+        "Synthesize your analysis into two concise, clear feedback statements."+\
+        "Output your response strictly in the following JSON format with no additional text:"+\
+        '{"COT_feedback": "Your evaluation of the COT reasoning.","Expansion_feedback": "Your evaluation of the expanded descriptive text, including any physical implausibilities and their likely causes."}'+\
+        "\n\n!!! AGAIN: ONLY OUTPUT THE JSON OBJECT. NOTHING ELSE. !!!"
+        
+
+
+
+        "(4) 一些包含我们期望生成的图片中物体的物理状态的问答对："
+        "结合问答对中物体的物理状态，判断思维链建模方向是否正确"，
+        如果不正确，结合输入文本，推测 why the LLM likely misunderstood the physics context
+        如果正确，assess whether each step in the CoT is physically accurate and logically connected，物体的物理状态和问答对中物体状态一致. Flag any incorrect assumptions, missing constraints, or illogical transitions."+\
+        "Step 2: Evaluate the Expanded Descriptive Text"+\
+        判断扩展的描述性文本中对物体的物理状态描述与问答对展现出的物体的物理状态是否一致
+        如果不一致，则分析其原因。例如COT建模不正确或者对文本进行扩展时，没有注意到query中包含的文本细节
+        "Step 3: Provide Structured Feedback"+\
+        "Synthesize your analysis into two concise, clear feedback statements."+\
+        "Output your response strictly in the following JSON format with no additional text:"+\
+        '{"COT_feedback": "Your evaluation of the chain-of-thought reasoning.","Expansion_feedback": "Your evaluation of the expanded descriptive text, including any physical implausibilities and their likely causes."}'
+        "\n\n!!! AGAIN: ONLY OUTPUT THE JSON OBJECT. NOTHING ELSE. !!!"
+
+
+
+        "Check if the CoT correctly identifies the target physics concept. If not, explain why the LLM likely misunderstood the physics context based on the query."+\
+        "If the concept is correctly identified, assess whether each step in the CoT is physically accurate and logically connected. Flag any incorrect assumptions, missing constraints, or illogical transitions."+\
+        "Step 2: Evaluate the Expanded Descriptive Text"+\
+        "Scan the expanded text for any descriptions that violate basic physical laws or common-sense physics (e.g., objects floating without support, impossible collisions)."+\
+        "For each violation, determine its root cause. Such as,Did it stem from a misaligned or incorrect CoT? Or did the CoT have the right direction but contain flawed reasoning or details?"+\
+        "Step 3: Provide Structured Feedback"+\
+        "Synthesize your analysis into two concise, clear feedback statements."+\
+        "Output your response strictly in the following JSON format with no additional text:"+\
+        '{"COT_feedback": "Your evaluation of the chain-of-thought reasoning.","Expansion_feedback": "Your evaluation of the expanded descriptive text, including any physical implausibilities and their likely causes."}'
+        "\n\n!!! AGAIN: ONLY OUTPUT THE JSON OBJECT. NOTHING ELSE. !!!"
+
+
+
+        instruct_MLLM = "You are a multimodal AI assistant specialized in physics-aware image evaluation. You are given:\n"+\
+        "- A generated image based on an LLM-expanded text"+\
+        "- A list of (question, expected_answer) pairs that define the required physical states of objects in the image."+\
+        你的任务是针对(question, expected_answer) pairs 中每一个问题, 分析图片中物体的物理状态是否和expected_answer一样,
+        最终，输出图片中所有物体不符合物理常识状态的行为.
+        "Format your response as:"
+        "physical_state_feedback: [图片中所有物体不符合物理常识状态的行为]"
+
+        instruct_MLLM =  "You are a multimodal AI assistant specialized in evaluating physical plausibility in images. You will be given:\n"+\    
+        "- A generated image derived from an LLM-expanded text prompt.\n"+\    
+        "- A list of (question, expected_answer) pairs that define the required physical states or behaviors of objects in the scene.\n\n"+\    
+        "For each pair, assess whether the depicted object(s) in the image conform to the expected physical state described in the expected_answer. " +\   
+        "Identify and report only those instances where the image shows physically implausible or inconsistent object states—i.e., violations of basic physics or mismatches with the expected answers.\n\n"+\    
+        "Format your response strictly as:\n"+\  
+        "physical_state_feedback: [all observed instances where objects in the image exhibit states or behaviors that violate basic physical laws or contradict the expected answers]"
+
+
+instruct_MLLM = "You are a multi-modal language model with strong image analysis and prompt engineering capabilities" + \
+        f"You will be provided with a generated image and its corresponding expected physical state descriptions.(phy_des)."+\
+        "Please carefully analyze the image, then identify any behaviors or states of objects in the image that deviate from the expected physical states."+\
+        "For your answer use the format:" + \
+        "Inference 1: [Brief description of physical state issues]"
